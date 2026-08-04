@@ -2,17 +2,83 @@
 <html>
 <head>
     <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.CSS">
 </head>
 <body>
-    <h1>Hello World</h1>
-</body>
-</html>
-<body>
+    <h1 id="title">My Website</h1>
 <h1>Hi, I'm Kaneeta</h1>
 <p>Welcome to my Portfolio Website.</p>
 <h2>Future Web Developer</h2>
 <p>I'm learning HTML and building my first portfolio website.</p>
-<button>Contact Me</button>
+<button id="btn">Contact Me</button>
 <h2>About Me</h2>
 <p>I'm an Engineering student. I'm learning web development.</p>
+<nav>
+    <a href="#">Home</a> |
+    <a href="#">Skills</a> |
+    <a href="#">Education</a> |
+    <a href="#">Contact</a>
+</nav>
+<h2>Skills</h2>
+<div class="skills">
+    <div>HTML</div>
+    <div>CSS</div>
+    <div>JavaScript</div>
+    <div>Communication</div>
+    <div>Teamwork</div>
+</div>
+<h2>Education</h2> 
+<div class="education">
+    <div>Matric</div>
+    <div>Intermediate</div>
+</div>
+<section id="experience">
+    <h2>Experience</h2>
+    <div class="experience">
+        <div class="experience-card">
+            <h3>Frontend Web Development</h3>
+            <p>Currently learning HTML, CSS and JavaScript.</p>
+        </div>
+        <div class="experience-card">
+            <h3>Portfolio Website</h3>
+            <p>Built a responsive personal portfolio website.</p>
+        </div>
+    </div>
+</section>
+<h2>Contact Me</h2>
+<form>
+    <label>Name:</label><br>
+    <input type="text"><br><br>
+    <label>Email:</label><br>
+    <input type="email"><br><br>
+    <label>Message:</label><br>
+    <textarea></textarea><br><br>
+    <button>Submit</button>
+</form>
+<footer>
+    <p>© 2026 My Portfolio. All Rights Reserved.</p>
+</footer>
+<button id="topBtn">
+    ↑ Top
+</button>
+<script src="script.js"></script>
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+        <div class="project-card">
+            <h3>Portfolio Website</h3>
+            <p>My personal portfolio website made with HTML and CSS.</p>
+        </div>
+        <div class="project-card">
+            <h3>Login Form</h3>
+            <p>A simple responsive login form using HTML and CSS.</p>
+        </div>
+        <div class="project-card">
+            <h3>Landing Page</h3>
+            <p>A modern landing page with responsive design.</p>
+        </div>
+    </div>
+</section>
+<a href="resume.pdf" download>Download Resume</a>
 </body>
+</html>
